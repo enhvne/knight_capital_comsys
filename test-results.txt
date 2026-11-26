@@ -1,0 +1,7 @@
+PASS normal: summary actual=100 tracked=100 stale=0 stop=target
+PASS failure: summary actual=300 tracked=0 stale=1 stop=demo-cap
+PASS safe: summary actual=0 tracked=0 stale=1 stop=version-check
+PASS guard: summary actual=100 tracked=0 stale=1 stop=output-limit
+PASS flag-off: summary actual=100 tracked=100 stale=1 stop=target
+PASS rollback: summary actual=300 tracked=0 stale=8 stop=demo-cap
+PASS invalid mode (7/7)
